@@ -1,12 +1,25 @@
 {
-  "name": "backend",
+  "name": "pdf-converter",
   "version": "1.0.0",
-  "main": "index.js",
+  "type": "module",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "docker:build": "docker build -t pdf-converter .",
+    "docker:run": "docker run -p 5000:5000 pdf-converter"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "dependencies": {
+    "archiver": "^5.3.2",
+    "busboy": "^1.6.0",
+    "cors": "^2.8.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2",
+    "pdfjs-dist": "^5.4.149",
+    "tesseract.js": "^6.0.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
 }
