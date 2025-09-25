@@ -35,7 +35,6 @@ const uploadFile = async (req, res) => {
         const publicId = `${fileUuid}.${extension}`;
 
         fileProcessed = true;
-
         // Upload buffer to Cloudinary
         const uploadStream = cloudinary.uploader.upload_stream(
           { resource_type: resourceType, public_id: publicId },
