@@ -74,7 +74,7 @@ const CloudShare = () => {
       const formData = new FormData();
       formData.append('file', selectedFile);
       
-      const response = await fetch('http://localhost:5000/api/upload', {
+      const response = await fetch('https://cloudshare-backend-yb6q.onrender.com/api/upload', {
         method: 'POST',
         body: formData
       });
@@ -109,7 +109,7 @@ const CloudShare = () => {
     setDownloadStatus('searching');
     
     try {
-      const response = await fetch(`http://localhost:5000/api/download/${downloadId}`);
+      const response = await fetch(`https://cloudshare-backend-yb6q.onrender.com/api/download/${downloadId}`);
       
       if (response.status === 404) {
         setFileInfo(null);
