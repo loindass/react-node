@@ -5,15 +5,15 @@
 
 ### Frontend:--  ReactJS
 ### Backend:--  NodeJS
-### Database:--  MongoDB , MongoDB Atlas
+### Database:--  MongoDB , MongoDB  , Atlas
 
 
 ## Projects 
 
 ### CompressToPdf:-- A full Documentation problems Solution.
 ### EcoTrack:-- An Eco Activity Tracking WebApp.
-### TransForma:-- 
 ### QuickQR:-- A Text and Image to QrCode generator WebApp
-### Imagine:--
-### MailPilot AI:--
-### 
+### Imagine 1.0:-- An AI based image generation webapp using Pollination.Ai in Backend
+### Imagine 2.0:-- An AI based image generation webapp using Puter.ai in Frontend 
+### MailPilot AI:-- An AI based Email generation webapp
+### CloudShare:-- A cloud based file sharing webapp using keys
