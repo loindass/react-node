@@ -17,7 +17,7 @@ const ImagineAi = () => {
     setGeneratedImage('');
     
     try {
-      const response = await fetch('https://imgine-ai.onrender.com/api/generateImage', {
+      const response = await fetch('http://localhost:5000/api/generateImage', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
